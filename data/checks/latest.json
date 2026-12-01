@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T06:16:55Z",
+ "generated": "2026-12-01T06:32:37Z",
  "latest": {
   "pravo-novgorod|russia/novgorod/acts": {
    "attempt": 1,
@@ -12,26 +12,45 @@
     "sampled": 2
    },
    "census": {
-    "checked": 2049,
+    "checked": 2063,
     "current": 2049,
     "gone": 0,
     "held": 2049,
     "newest_in_repo": "2026-10-28",
-    "pending": 0,
+    "pending": 14,
     "repo": 2049,
-    "source_in_scope": 2049
+    "source_in_scope": 2063
    },
-   "check_id": "ru-pravo-novgorod-20261130T054326Z",
-   "commits": null,
+   "check_id": "ru-pravo-novgorod-20261201T055232Z",
+   "commits": {
+    "count": 2,
+    "from": "3d9a8cd38b6b63f73739af51a943d92a4789b5bd",
+    "to": "0439aa235ae068dec68f14a35c55e1c9c7b9dcce"
+   },
    "corpus": "russia/novgorod/acts",
    "error": null,
-   "finished": "2026-11-30T05:44:16Z",
+   "finished": "2026-12-01T05:54:00Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region53: 2049 law-type documents listed (every page read); 2049 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region53: 2063 law-type documents listed (every page read); 2049 held here; 14 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "5300202611300001",
+     "5300202611300002",
+     "5300202611300007",
+     "5300202611300008",
+     "5300202611300009",
+     "5300202611300010",
+     "5300202611300011",
+     "5300202611300012",
+     "5300202611300013",
+     "5300202611300014",
+     "5300202611300015",
+     "5300202611300017",
+     "5300202611300018",
+     "5300202611300019"
+    ],
     "changed": [],
     "removed": []
    },
@@ -39,16 +58,41 @@
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "5300202611300001",
+     "5300202611300002",
+     "5300202611300007",
+     "5300202611300008",
+     "5300202611300009",
+     "5300202611300010",
+     "5300202611300011",
+     "5300202611300012",
+     "5300202611300013",
+     "5300202611300014",
+     "5300202611300015",
+     "5300202611300017",
+     "5300202611300018",
+     "5300202611300019"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "2049 law-type documents in block region53; newest published 2026-10-28",
+   "snapshot": "2063 law-type documents in block region53; newest published 2026-11-30",
    "source": "pravo-novgorod",
-   "started": "2026-11-30T05:43:26Z",
+   "started": "2026-12-01T05:52:32Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261201-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +101,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 279,
+    "versions_checked": 280,
     "versions_differ": 0
    }
   }
