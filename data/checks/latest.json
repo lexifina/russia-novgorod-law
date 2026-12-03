@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T06:16:36Z",
+ "generated": "2026-12-03T06:16:12Z",
  "latest": {
   "pravo-novgorod|russia/novgorod/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 2063,
     "source_in_scope": 2063
    },
-   "check_id": "ru-pravo-novgorod-20261202T054612Z",
+   "check_id": "ru-pravo-novgorod-20261203T054325Z",
    "commits": null,
    "corpus": "russia/novgorod/acts",
    "error": null,
-   "finished": "2026-12-02T05:47:00Z",
+   "finished": "2026-12-03T05:44:18Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region53: 2063 law-type documents listed (every page read); 2063 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "2063 law-type documents in block region53; newest published 2026-11-30",
    "source": "pravo-novgorod",
-   "started": "2026-12-02T05:46:12Z",
+   "started": "2026-12-03T05:43:25Z",
    "unexplained": 0,
    "update": {
     "parts": []
