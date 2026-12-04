@@ -1,6 +1,6 @@
 # Novgorod Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 22 versions, from 2026-02-03 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region53>
+Законы 2026 · 23 versions, from 2026-02-03 (latest in force: 2026-12-03) · <http://publication.pravo.gov.ru/documents/block/region53>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -31,6 +31,8 @@
 | Областной закон № 31-ОЗ | [31-oz.md](31-oz.md) | 1 | 2026-11-30 |
 | Областной закон № 32-ОЗ | [32-oz.md](32-oz.md) | 1 | 2026-11-30 |
 | Областной закон № 33-ОЗ | [33-oz.md](33-oz.md) | 1 | 2026-11-30 |
+| Областной закон № 34-ОЗ | [34-oz.md](34-oz.md) | 1 | 2026-12-03 |
+| Областной закон № 35-ОЗ | [35-oz.md](35-oz.md) | 1 | 2026-12-03 |
 | Областной закон № 4-ОЗ | [4-oz.md](4-oz.md) | 1 | 2026-10-28 |
 | Областной закон № 5-ОЗ | [5-oz.md](5-oz.md) | 1 | 2026-10-28 |
 | Областной закон № 6-ОЗ | [6-oz.md](6-oz.md) | 1 | 2026-10-28 |
