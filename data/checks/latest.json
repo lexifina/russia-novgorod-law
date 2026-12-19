@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-18T23:44:27Z",
+ "generated": "2026-12-19T15:11:03Z",
  "latest": {
   "pravo-novgorod|russia/novgorod/acts": {
-   "attempt": 5,
+   "attempt": 7,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-novgorod-20261218T233927Z",
+   "check_id": "ru-pravo-novgorod-20261219T150534Z",
    "commits": null,
    "corpus": "russia/novgorod/acts",
    "error": "RuntimeError: russia-novgorod-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-18T23:39:29Z",
+   "finished": "2026-12-19T15:05:35Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-novgorod",
-   "started": "2026-12-18T23:39:27Z",
+   "started": "2026-12-19T15:05:34Z",
    "unexplained": 0,
    "verify": null
   }
